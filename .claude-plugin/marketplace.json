@@ -1,0 +1,11 @@
+{
+  "name": "viquialochis-plugins",
+  "owner": { "name": "Victoria Alochis" },
+  "plugins": [
+    {
+      "name": "dev-productivity-pack",
+      "source": "./",
+      "description": "Skills, commands, subagents and hooks for everyday developer work."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "dev-productivity-pack",
+  "version": "1.0.0",
+  "description": "Skills, slash commands, a review subagent and safety hooks that automate everyday developer work in Claude Code.",
+  "author": { "name": "Victoria Alochis" },
+  "license": "MIT",
+  "keywords": ["skills", "code-review", "commits", "security", "hooks"]
+}
